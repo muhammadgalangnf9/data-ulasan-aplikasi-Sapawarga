@@ -185,7 +185,9 @@ dataset/dataset_final.csv
   dan digunakan sebagai dataset penelitian.
   
 - **Perlu Pemeriksaan:** disimpan sebagai
-```textdataset/data_perlu_cek.csv```
+```text
+dataset/data_perlu_cek.csv
+```
 dan tidak digunakan dalam pemodelan.
 
 Data dengan status **Tidak Layak** akan diproses secara terpisah pada Tahap 5.
