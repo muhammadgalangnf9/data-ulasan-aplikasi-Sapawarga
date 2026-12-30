@@ -176,13 +176,14 @@ dataset/anotasi_ulasan.csv
 python finalize.py
 ```
 
-Tahap ini memisahkan data berdasarkan status validasi:
+Tahap ini memisahkan data berdasarkan status validasi menjadi dua file CSV:
 
-- Layak: digunakan untuk dataset penelitian.
-- Perlu Pemeriksaan: tidak digunakan dalam pemodelan.
-- Tidak Layak: tidak digunakan dalam pemodelan.
+- **Layak:** disimpan sebagai `dataset/dataset_final.csv` dan digunakan sebagai dataset penelitian.
+- **Perlu Pemeriksaan:** disimpan sebagai `dataset/data_perlu_cek.csv` dan tidak digunakan dalam pemodelan.
 
-Data yang dikeluarkan tetap disimpan sebagai arsip untuk dokumentasi.
+Data dengan status **Tidak Layak** akan diproses secara terpisah pada Tahap 5.
+
+Data yang tidak digunakan dalam pemodelan tetap disimpan sebagai arsip untuk dokumentasi dan evaluasi.
 
 ### Tahap 5 — Ekspor Data Tidak Layak
 
