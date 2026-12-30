@@ -178,8 +178,8 @@ python finalize.py
 
 Tahap ini memisahkan data berdasarkan status validasi menjadi dua file CSV:
 
-- **Layak:** disimpan sebagai `dataset/dataset_final.csv` dan digunakan sebagai dataset penelitian.
-- **Perlu Pemeriksaan:** disimpan sebagai `dataset/data_perlu_cek.csv` dan tidak digunakan dalam pemodelan.
+- **Layak:** disimpan sebagai ```text dataset/dataset_final.csv``` dan digunakan sebagai dataset penelitian.
+- **Perlu Pemeriksaan:** disimpan sebagai ```textdataset/data_perlu_cek.csv``` dan tidak digunakan dalam pemodelan.
 
 Data dengan status **Tidak Layak** akan diproses secara terpisah pada Tahap 5.
 
